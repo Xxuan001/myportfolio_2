@@ -1,6 +1,10 @@
 import './App.css';
-
 import { BrowserRouter as Router, Routes,Route } from "react-router-dom";
+
+//all the pages created for later click to go to
+import Home from './pages/Home';
+import About from './pages/About';
+import Contact from './pages/Contact';  
 
 
 function App() {
@@ -8,9 +12,9 @@ function App() {
     <div className="App">
       <Router>
         <Routes>
-          <Route path="/" element={<div>Home Page</div>} />
-          <Route path="/about" element={<div>About Page</div>} />
-          <Route path="/contact" element={<div>Contact Page</div>} />
+          <Route path="/" element={< Home />} />
+          <Route path="/About" element={< About />} />
+          <Route path="/Contact" element={< Contact />} />
         </Routes>
       </Router>
     </div>
